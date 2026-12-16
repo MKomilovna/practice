@@ -10,9 +10,8 @@ print("===== DEFINE (parametr) vs CALL (argument) =====")
 # Function - reusable block of code!
 # Instead of block {} in JAVA, Python uses indentation!
 
+
 # DEFINE - build/ parametr
-
-
 def greet(a):
     # pass
     print(f"How do you do, {a}")
@@ -32,9 +31,9 @@ print("result2:", result2)
 
 
 print("===== Keyword & default arguments =====")
+
+
 # DEFINE
-
-
 def give_greet(name, age=22):
     print("give_greet is executed")
     return f"Hi {name}, you are {age} years old!"
@@ -46,3 +45,17 @@ print("result3:", result3)
 
 result4 = give_greet("John")
 print("result4:", result4)
+
+
+print("===== Scope =====")
+b = 100  # 3
+
+
+# DEFINE
+def calculate(a):  # 2
+    c = a * b  # 1
+    print(f"the c value: {c}")
+
+
+# CALL
+calculate(5)
